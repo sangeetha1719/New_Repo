@@ -15,4 +15,12 @@
 ## steps to make and commit a new version of your project:
 1. `git add .` - add all files in this directory to a new project version.
    - ** this does not commit, it just stages changes , these changes can stil be over written **
-2. `git commit -m "commit message" 
+2. `git commit -m "commit message"  - this command makes a comit and gives it a message
+
+##  steps to push commits to github.com
+1. `git push origin -u master` - pushes all commits to github
+2. All subsequent pushes `git push`
+
+##  vocab:
+- `commit` - to save a version , you can commit locally , push commit to github.
+- `push`  - to push commits to online repository
